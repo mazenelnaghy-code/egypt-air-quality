@@ -1071,11 +1071,19 @@ luxor,Luxor,Luxor,luxor,2026-12-10,24,24.0,54.7,81.16,112.9,141.0,14.5,4.2,14
 mansoura,Mansoura,Dakahlia,mansoura,2026-12-10,24,25.87,53.5,39.28,80.8,82.0,13.7,4.8,16
 port_said,Port Said,Port Said,port_said,2026-12-10,24,17.25,32.2,24.08,60.7,64.0,14.1,6.5,12
 suez,Suez,Suez,suez,2026-12-10,24,14.75,18.4,24.59,58.1,61.0,14.2,3.3,10
-alexandria,Alexandria,Alexandria,alexandria,2026-12-11,16,12.26,16.7,31.31,61.1,63.0,15.0,8.1,2
-aswan,Aswan,Aswan,aswan,2026-12-11,16,14.47,17.5,53.75,83.7,124.0,16.7,11.1,4
-cairo,Cairo,Cairo,cairo_giza,2026-12-11,16,40.99,79.8,60.06,157.5,160.0,14.2,2.3,12
-giza,Giza,Giza,cairo_giza,2026-12-11,16,40.99,79.8,60.06,157.5,160.0,14.2,2.3,12
-luxor,Luxor,Luxor,luxor,2026-12-11,16,12.2,21.1,25.72,65.0,78.0,16.1,2.0,7
-mansoura,Mansoura,Dakahlia,mansoura,2026-12-11,16,25.79,56.9,36.29,90.1,93.0,14.0,4.8,8
-port_said,Port Said,Port Said,port_said,2026-12-11,16,20.64,30.0,29.46,67.3,69.0,14.9,5.1,9
-suez,Suez,Suez,suez,2026-12-11,16,13.99,15.1,20.61,61.2,62.0,14.5,5.3,1
+alexandria,Alexandria,Alexandria,alexandria,2026-12-11,24,19.29,44.9,44.5,62.9,69.0,14.5,6.9,10
+aswan,Aswan,Aswan,aswan,2026-12-11,24,14.37,17.5,49.94,76.6,124.0,16.9,11.9,7
+cairo,Cairo,Cairo,cairo_giza,2026-12-11,24,71.78,167.5,101.68,158.1,161.0,14.4,2.3,20
+giza,Giza,Giza,cairo_giza,2026-12-11,24,71.78,167.5,101.68,158.1,161.0,14.4,2.3,20
+luxor,Luxor,Luxor,luxor,2026-12-11,24,15.4,33.1,42.58,63.5,78.0,16.1,2.4,12
+mansoura,Mansoura,Dakahlia,mansoura,2026-12-11,24,32.43,56.9,45.81,91.3,94.0,13.4,4.2,16
+port_said,Port Said,Port Said,port_said,2026-12-11,24,19.45,30.0,28.59,68.3,71.0,14.5,5.0,15
+suez,Suez,Suez,suez,2026-12-11,24,16.36,20.0,23.79,61.9,64.0,14.4,5.2,13
+alexandria,Alexandria,Alexandria,alexandria,2026-12-12,10,20.23,24.6,45.08,72.5,75.0,11.7,5.7,9
+aswan,Aswan,Aswan,aswan,2026-12-12,10,15.34,16.4,62.57,60.7,61.0,14.7,7.9,7
+cairo,Cairo,Cairo,cairo_giza,2026-12-12,10,72.9,98.4,119.02,163.7,166.0,12.2,1.5,10
+giza,Giza,Giza,cairo_giza,2026-12-12,10,72.9,98.4,119.02,163.7,166.0,12.2,1.5,10
+luxor,Luxor,Luxor,luxor,2026-12-12,10,33.96,39.1,120.61,69.2,76.0,16.1,2.4,10
+mansoura,Mansoura,Dakahlia,mansoura,2026-12-12,10,44.53,56.5,57.11,96.4,101.0,10.7,3.5,9
+port_said,Port Said,Port Said,port_said,2026-12-12,10,30.54,36.3,44.02,70.3,72.0,11.9,4.4,10
+suez,Suez,Suez,suez,2026-12-12,10,16.72,18.9,21.31,65.0,66.0,12.4,6.2,8
