@@ -1,9 +1,9 @@
 city_id,city_name,governorate,aqi_grid,latitude,longitude,observed_at,pm2_5,pm10,us_aqi,aqi_category,temperature_c,humidity_pct,wind_speed_kmh
-alexandria,Alexandria,Alexandria,alexandria,31.2001,29.9187,2026-12-16 08:00:00,34.4,74.4,75.0,Moderate,14.4,67.0,6.2
-aswan,Aswan,Aswan,aswan,24.0889,32.8998,2026-12-16 08:00:00,34.1,245.9,85.0,Moderate,17.0,36.0,4.0
-cairo,Cairo,Cairo,cairo_giza,30.0444,31.2357,2026-12-16 08:00:00,28.9,120.0,81.0,Moderate,12.4,61.0,8.3
-giza,Giza,Giza,cairo_giza,30.0131,31.2089,2026-12-16 08:00:00,28.9,120.0,81.0,Moderate,12.4,61.0,8.3
-luxor,Luxor,Luxor,luxor,25.6872,32.6396,2026-12-16 08:00:00,38.1,261.7,105.0,Unhealthy for sensitive groups,16.5,39.0,6.7
-mansoura,Mansoura,Dakahlia,mansoura,31.0409,31.3785,2026-12-16 08:00:00,19.3,59.5,79.0,Moderate,14.2,52.0,5.4
-port_said,Port Said,Port Said,port_said,31.2653,32.3019,2026-12-16 08:00:00,17.9,55.5,66.0,Moderate,13.8,58.0,7.1
-suez,Suez,Suez,suez,29.9668,32.5498,2026-12-16 08:00:00,12.5,34.8,61.0,Moderate,14.7,48.0,2.6
+alexandria,Alexandria,Alexandria,alexandria,31.2001,29.9187,2026-12-16 21:00:00,14.2,24.1,89.0,Moderate,14.4,87.0,4.6
+aswan,Aswan,Aswan,aswan,24.0889,32.8998,2026-12-16 21:00:00,47.8,239.3,123.0,Unhealthy for sensitive groups,14.7,51.0,13.1
+cairo,Cairo,Cairo,cairo_giza,30.0444,31.2357,2026-12-16 21:00:00,160.4,279.3,134.0,Unhealthy for sensitive groups,11.7,70.0,1.5
+giza,Giza,Giza,cairo_giza,30.0131,31.2089,2026-12-16 21:00:00,160.4,279.3,134.0,Unhealthy for sensitive groups,11.7,70.0,1.5
+luxor,Luxor,Luxor,luxor,25.6872,32.6396,2026-12-16 21:00:00,110.1,514.1,147.0,Unhealthy for sensitive groups,15.1,55.0,3.2
+mansoura,Mansoura,Dakahlia,mansoura,31.0409,31.3785,2026-12-16 21:00:00,59.4,82.3,101.0,Unhealthy for sensitive groups,10.0,94.0,3.9
+port_said,Port Said,Port Said,port_said,31.2653,32.3019,2026-12-16 21:00:00,12.0,16.8,71.0,Moderate,14.4,86.0,6.9
+suez,Suez,Suez,suez,29.9668,32.5498,2026-12-16 21:00:00,25.1,84.1,67.0,Moderate,13.9,60.0,6.9
