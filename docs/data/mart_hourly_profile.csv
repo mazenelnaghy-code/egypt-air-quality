@@ -2,18 +2,18 @@ city_name,aqi_grid,hour_of_day_local,avg_pm2_5,avg_us_aqi,sample_size
 Alexandria,alexandria,0,11.87,54.4,141
 Alexandria,alexandria,1,11.69,54.5,141
 Alexandria,alexandria,2,11.6,54.4,141
-Alexandria,alexandria,3,11.56,54.6,142
-Alexandria,alexandria,4,11.69,54.6,142
-Alexandria,alexandria,5,11.81,54.5,142
-Alexandria,alexandria,6,12.14,54.6,142
-Alexandria,alexandria,7,12.86,54.6,142
-Alexandria,alexandria,8,13.34,54.7,141
-Alexandria,alexandria,9,13.67,55.0,141
-Alexandria,alexandria,10,13.38,56.4,141
-Alexandria,alexandria,11,13.03,57.1,141
-Alexandria,alexandria,12,12.94,56.5,141
-Alexandria,alexandria,13,12.47,55.8,141
-Alexandria,alexandria,14,11.94,54.9,141
+Alexandria,alexandria,3,11.55,54.6,142
+Alexandria,alexandria,4,11.68,54.6,142
+Alexandria,alexandria,5,11.8,54.5,142
+Alexandria,alexandria,6,12.13,54.6,142
+Alexandria,alexandria,7,12.84,54.6,142
+Alexandria,alexandria,8,13.29,54.6,142
+Alexandria,alexandria,9,13.61,54.9,142
+Alexandria,alexandria,10,13.33,56.3,142
+Alexandria,alexandria,11,12.98,57.0,142
+Alexandria,alexandria,12,12.88,56.4,142
+Alexandria,alexandria,13,12.42,55.7,142
+Alexandria,alexandria,14,11.89,54.8,142
 Alexandria,alexandria,15,11.44,54.6,141
 Alexandria,alexandria,16,11.09,54.6,141
 Alexandria,alexandria,17,11.21,54.7,141
@@ -25,19 +25,19 @@ Alexandria,alexandria,22,12.08,54.6,141
 Alexandria,alexandria,23,12.06,54.5,142
 Aswan,aswan,0,59.32,140.6,141
 Aswan,aswan,1,66.42,140.8,141
-Aswan,aswan,2,71.05,140.7,141
-Aswan,aswan,3,73.49,141.0,142
-Aswan,aswan,4,72.58,141.2,142
-Aswan,aswan,5,70.19,141.2,142
-Aswan,aswan,6,67.15,141.3,142
-Aswan,aswan,7,63.87,141.3,142
-Aswan,aswan,8,59.9,140.9,141
-Aswan,aswan,9,56.69,140.8,141
-Aswan,aswan,10,51.68,140.6,141
-Aswan,aswan,11,45.17,140.5,141
-Aswan,aswan,12,40.38,140.5,141
-Aswan,aswan,13,36.96,140.4,141
-Aswan,aswan,14,34.91,140.4,141
+Aswan,aswan,2,71.1,140.7,141
+Aswan,aswan,3,73.56,141.0,142
+Aswan,aswan,4,72.65,141.2,142
+Aswan,aswan,5,70.27,141.3,142
+Aswan,aswan,6,67.21,141.3,142
+Aswan,aswan,7,63.93,141.3,142
+Aswan,aswan,8,60.03,141.3,142
+Aswan,aswan,9,56.8,141.1,142
+Aswan,aswan,10,51.75,141.0,142
+Aswan,aswan,11,45.2,140.9,142
+Aswan,aswan,12,40.37,140.8,142
+Aswan,aswan,13,36.95,140.7,142
+Aswan,aswan,14,34.89,140.7,142
 Aswan,aswan,15,31.96,140.4,141
 Aswan,aswan,16,30.86,140.5,141
 Aswan,aswan,17,30.61,140.5,141
@@ -49,19 +49,19 @@ Aswan,aswan,22,42.98,140.6,141
 Aswan,aswan,23,50.39,140.1,142
 Cairo,cairo_giza,0,25.76,75.5,141
 Cairo,cairo_giza,1,23.93,75.5,141
-Cairo,cairo_giza,2,23.18,75.5,141
-Cairo,cairo_giza,3,22.85,75.5,142
-Cairo,cairo_giza,4,23.03,75.5,142
-Cairo,cairo_giza,5,23.36,75.5,142
-Cairo,cairo_giza,6,24.14,75.5,142
-Cairo,cairo_giza,7,25.22,75.5,142
-Cairo,cairo_giza,8,24.82,75.0,141
-Cairo,cairo_giza,9,23.13,75.1,141
-Cairo,cairo_giza,10,20.43,75.0,141
-Cairo,cairo_giza,11,18.26,75.2,141
-Cairo,cairo_giza,12,17.51,75.1,141
-Cairo,cairo_giza,13,17.15,75.1,141
-Cairo,cairo_giza,14,16.61,75.1,141
+Cairo,cairo_giza,2,23.19,75.5,141
+Cairo,cairo_giza,3,22.79,75.5,142
+Cairo,cairo_giza,4,22.93,75.5,142
+Cairo,cairo_giza,5,23.34,75.4,142
+Cairo,cairo_giza,6,24.23,75.5,142
+Cairo,cairo_giza,7,25.27,75.5,142
+Cairo,cairo_giza,8,24.89,75.4,142
+Cairo,cairo_giza,9,23.16,75.5,142
+Cairo,cairo_giza,10,20.44,75.5,142
+Cairo,cairo_giza,11,18.24,75.6,142
+Cairo,cairo_giza,12,17.48,75.6,142
+Cairo,cairo_giza,13,17.12,75.5,142
+Cairo,cairo_giza,14,16.58,75.5,142
 Cairo,cairo_giza,15,16.17,75.2,141
 Cairo,cairo_giza,16,16.11,75.1,141
 Cairo,cairo_giza,17,17.31,75.1,141
@@ -73,19 +73,19 @@ Cairo,cairo_giza,22,28.01,76.6,141
 Cairo,cairo_giza,23,27.37,75.7,142
 Giza,cairo_giza,0,25.76,75.5,141
 Giza,cairo_giza,1,23.93,75.5,141
-Giza,cairo_giza,2,23.18,75.5,141
-Giza,cairo_giza,3,22.85,75.5,142
-Giza,cairo_giza,4,23.03,75.5,142
-Giza,cairo_giza,5,23.36,75.5,142
-Giza,cairo_giza,6,24.14,75.5,142
-Giza,cairo_giza,7,25.22,75.5,142
-Giza,cairo_giza,8,24.82,75.0,141
-Giza,cairo_giza,9,23.13,75.1,141
-Giza,cairo_giza,10,20.43,75.0,141
-Giza,cairo_giza,11,18.26,75.2,141
-Giza,cairo_giza,12,17.51,75.1,141
-Giza,cairo_giza,13,17.15,75.1,141
-Giza,cairo_giza,14,16.61,75.1,141
+Giza,cairo_giza,2,23.19,75.5,141
+Giza,cairo_giza,3,22.79,75.5,142
+Giza,cairo_giza,4,22.93,75.5,142
+Giza,cairo_giza,5,23.34,75.4,142
+Giza,cairo_giza,6,24.23,75.5,142
+Giza,cairo_giza,7,25.27,75.5,142
+Giza,cairo_giza,8,24.89,75.4,142
+Giza,cairo_giza,9,23.16,75.5,142
+Giza,cairo_giza,10,20.44,75.5,142
+Giza,cairo_giza,11,18.24,75.6,142
+Giza,cairo_giza,12,17.48,75.6,142
+Giza,cairo_giza,13,17.12,75.5,142
+Giza,cairo_giza,14,16.58,75.5,142
 Giza,cairo_giza,15,16.17,75.2,141
 Giza,cairo_giza,16,16.11,75.1,141
 Giza,cairo_giza,17,17.31,75.1,141
@@ -97,19 +97,19 @@ Giza,cairo_giza,22,28.01,76.6,141
 Giza,cairo_giza,23,27.37,75.7,142
 Luxor,luxor,0,72.28,134.9,141
 Luxor,luxor,1,71.38,135.0,141
-Luxor,luxor,2,69.08,135.0,141
-Luxor,luxor,3,67.04,135.4,142
-Luxor,luxor,4,64.44,135.4,142
+Luxor,luxor,2,69.07,135.0,141
+Luxor,luxor,3,67.03,135.4,142
+Luxor,luxor,4,64.43,135.4,142
 Luxor,luxor,5,61.62,135.3,142
 Luxor,luxor,6,59.34,135.4,142
-Luxor,luxor,7,57.71,135.3,142
-Luxor,luxor,8,54.53,135.0,141
-Luxor,luxor,9,48.3,135.0,141
-Luxor,luxor,10,39.03,134.9,141
-Luxor,luxor,11,31.67,134.6,141
-Luxor,luxor,12,27.7,134.6,141
-Luxor,luxor,13,26.03,134.6,141
-Luxor,luxor,14,26.79,134.5,141
+Luxor,luxor,7,57.72,135.3,142
+Luxor,luxor,8,54.59,135.3,142
+Luxor,luxor,9,48.28,135.2,142
+Luxor,luxor,10,38.97,135.1,142
+Luxor,luxor,11,31.62,134.8,142
+Luxor,luxor,12,27.67,134.8,142
+Luxor,luxor,13,26.0,134.8,142
+Luxor,luxor,14,26.74,134.7,142
 Luxor,luxor,15,26.93,134.5,141
 Luxor,luxor,16,29.46,134.5,141
 Luxor,luxor,17,32.78,134.5,141
@@ -121,19 +121,19 @@ Luxor,luxor,22,64.74,134.8,141
 Luxor,luxor,23,70.19,134.6,142
 Mansoura,mansoura,0,16.77,59.0,141
 Mansoura,mansoura,1,16.63,59.0,141
-Mansoura,mansoura,2,16.88,59.1,141
-Mansoura,mansoura,3,17.09,59.0,142
-Mansoura,mansoura,4,17.56,59.1,142
-Mansoura,mansoura,5,18.08,59.2,142
-Mansoura,mansoura,6,18.58,59.2,142
+Mansoura,mansoura,2,16.89,59.1,141
+Mansoura,mansoura,3,17.12,59.0,142
+Mansoura,mansoura,4,17.54,59.1,142
+Mansoura,mansoura,5,18.07,59.2,142
+Mansoura,mansoura,6,18.59,59.2,142
 Mansoura,mansoura,7,18.12,59.2,142
-Mansoura,mansoura,8,16.88,59.0,141
-Mansoura,mansoura,9,14.43,59.0,141
-Mansoura,mansoura,10,12.06,59.1,141
-Mansoura,mansoura,11,10.82,59.0,141
-Mansoura,mansoura,12,10.45,59.0,141
-Mansoura,mansoura,13,10.22,59.0,141
-Mansoura,mansoura,14,10.0,59.0,141
+Mansoura,mansoura,8,17.08,59.2,142
+Mansoura,mansoura,9,14.58,59.2,142
+Mansoura,mansoura,10,12.11,59.2,142
+Mansoura,mansoura,11,10.83,59.2,142
+Mansoura,mansoura,12,10.44,59.2,142
+Mansoura,mansoura,13,10.2,59.2,142
+Mansoura,mansoura,14,9.98,59.2,142
 Mansoura,mansoura,15,9.74,59.0,141
 Mansoura,mansoura,16,9.69,59.0,141
 Mansoura,mansoura,17,10.01,59.1,141
@@ -147,17 +147,17 @@ Port Said,port_said,0,10.99,53.9,141
 Port Said,port_said,1,11.33,53.6,141
 Port Said,port_said,2,11.67,53.5,141
 Port Said,port_said,3,11.92,53.5,142
-Port Said,port_said,4,12.4,53.4,142
-Port Said,port_said,5,12.82,53.3,142
-Port Said,port_said,6,13.24,53.2,142
-Port Said,port_said,7,13.58,53.2,142
-Port Said,port_said,8,13.31,53.3,141
-Port Said,port_said,9,12.73,53.4,141
-Port Said,port_said,10,12.09,53.4,141
-Port Said,port_said,11,11.89,53.5,141
-Port Said,port_said,12,12.03,53.5,141
-Port Said,port_said,13,11.96,53.7,141
-Port Said,port_said,14,11.51,53.8,141
+Port Said,port_said,4,12.44,53.4,142
+Port Said,port_said,5,12.88,53.3,142
+Port Said,port_said,6,13.31,53.3,142
+Port Said,port_said,7,13.67,53.3,142
+Port Said,port_said,8,13.38,53.3,142
+Port Said,port_said,9,12.8,53.3,142
+Port Said,port_said,10,12.13,53.4,142
+Port Said,port_said,11,11.89,53.5,142
+Port Said,port_said,12,12.02,53.5,142
+Port Said,port_said,13,11.95,53.7,142
+Port Said,port_said,14,11.5,53.8,142
 Port Said,port_said,15,10.88,53.9,141
 Port Said,port_said,16,10.51,54.2,141
 Port Said,port_said,17,10.35,54.9,141
@@ -169,19 +169,19 @@ Port Said,port_said,22,10.3,55.5,141
 Port Said,port_said,23,10.56,54.6,142
 Suez,suez,0,13.74,65.9,141
 Suez,suez,1,13.31,62.4,141
-Suez,suez,2,12.79,60.8,141
-Suez,suez,3,12.7,60.4,142
-Suez,suez,4,12.52,60.3,142
-Suez,suez,5,12.45,60.4,142
-Suez,suez,6,12.63,60.3,142
-Suez,suez,7,13.12,60.3,142
-Suez,suez,8,13.47,60.4,141
-Suez,suez,9,14.36,60.4,141
-Suez,suez,10,15.06,60.5,141
-Suez,suez,11,15.75,60.5,141
-Suez,suez,12,16.27,60.5,141
-Suez,suez,13,16.4,60.4,141
-Suez,suez,14,16.68,60.4,141
+Suez,suez,2,12.78,60.8,141
+Suez,suez,3,12.69,60.4,142
+Suez,suez,4,12.5,60.3,142
+Suez,suez,5,12.43,60.4,142
+Suez,suez,6,12.62,60.3,142
+Suez,suez,7,13.11,60.3,142
+Suez,suez,8,13.47,60.4,142
+Suez,suez,9,14.36,60.4,142
+Suez,suez,10,15.07,60.5,142
+Suez,suez,11,15.75,60.5,142
+Suez,suez,12,16.25,60.5,142
+Suez,suez,13,16.38,60.4,142
+Suez,suez,14,16.65,60.5,142
 Suez,suez,15,17.0,60.4,141
 Suez,suez,16,16.3,62.2,141
 Suez,suez,17,15.75,66.8,141
