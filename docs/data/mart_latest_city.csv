@@ -1,9 +1,9 @@
 city_id,city_name,governorate,aqi_grid,latitude,longitude,observed_at,pm2_5,pm10,us_aqi,aqi_category,temperature_c,humidity_pct,wind_speed_kmh
-alexandria,Alexandria,Alexandria,alexandria,31.2001,29.9187,2026-12-25 06:00:00,10.1,25.4,151.0,Unhealthy,18.0,84.0,9.4
-aswan,Aswan,Aswan,aswan,24.0889,32.8998,2026-12-25 06:00:00,44.9,103.8,137.0,Unhealthy for sensitive groups,20.4,72.0,6.4
-cairo,Cairo,Cairo,cairo_giza,30.0444,31.2357,2026-12-25 06:00:00,71.0,166.4,179.0,Unhealthy,16.4,64.0,1.8
-giza,Giza,Giza,cairo_giza,30.0131,31.2089,2026-12-25 06:00:00,71.0,166.4,179.0,Unhealthy,16.4,64.0,1.8
-luxor,Luxor,Luxor,luxor,25.6872,32.6396,2026-12-25 06:00:00,44.2,124.8,129.0,Unhealthy for sensitive groups,15.1,69.0,2.7
-mansoura,Mansoura,Dakahlia,mansoura,31.0409,31.3785,2026-12-25 06:00:00,50.5,99.7,156.0,Unhealthy,14.7,66.0,5.4
-port_said,Port Said,Port Said,port_said,31.2653,32.3019,2026-12-25 06:00:00,56.4,139.4,105.0,Unhealthy for sensitive groups,15.0,77.0,6.5
-suez,Suez,Suez,suez,29.9668,32.5498,2026-12-25 06:00:00,39.7,106.4,139.0,Unhealthy for sensitive groups,20.2,85.0,4.2
+alexandria,Alexandria,Alexandria,alexandria,31.2001,29.9187,2026-12-25 13:00:00,11.1,32.1,119.0,Unhealthy for sensitive groups,19.6,67.0,12.4
+aswan,Aswan,Aswan,aswan,24.0889,32.8998,2026-12-25 13:00:00,35.5,87.8,126.0,Unhealthy for sensitive groups,30.7,37.0,4.7
+cairo,Cairo,Cairo,cairo_giza,30.0444,31.2357,2026-12-25 13:00:00,20.8,56.2,173.0,Unhealthy,23.4,41.0,9.1
+giza,Giza,Giza,cairo_giza,30.0131,31.2089,2026-12-25 13:00:00,20.8,56.2,173.0,Unhealthy,23.4,41.0,9.1
+luxor,Luxor,Luxor,luxor,25.6872,32.6396,2026-12-25 13:00:00,43.5,143.0,120.0,Unhealthy for sensitive groups,29.8,31.0,6.3
+mansoura,Mansoura,Dakahlia,mansoura,31.0409,31.3785,2026-12-25 13:00:00,14.3,32.3,154.0,Unhealthy,22.5,61.0,11.5
+port_said,Port Said,Port Said,port_said,31.2653,32.3019,2026-12-25 13:00:00,26.1,48.3,116.0,Unhealthy for sensitive groups,20.1,74.0,15.5
+suez,Suez,Suez,suez,29.9668,32.5498,2026-12-25 13:00:00,58.7,190.9,140.0,Unhealthy for sensitive groups,25.5,37.0,1.5
